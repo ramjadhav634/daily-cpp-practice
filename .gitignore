@@ -1,0 +1,22 @@
+# Build outputs
+*.o
+*.obj
+*.out
+*.exe
+*.a
+*.so
+*.elf
+*.bin
+*.hex
+*.map
+a.out
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+
+# Editor and OS files
+.vscode/
+.idea/
+*.swp
+.DS_Store
